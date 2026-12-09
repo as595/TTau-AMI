@@ -5,6 +5,8 @@ This repository contains full code to reproduce the analysis in:
 
 *Accretion-like variability in the radio emission of T Tau*, journal details...
 
+---
+
 The code is structured into notebooks:
 
 | No. | Notebook | What it does | Paper sections | Figures | Tables |
