@@ -1,4 +1,10 @@
 # TTau-AMI
+
+<p align="center">
+  <img src="figures/scaringi_fig2_ttau.png" alt="T Tau AMI-LA PSD" width="49%">
+  <img src="figures/ttau_k2_psd.png" alt="T Tau K2 PSD" width="49%">
+</p>
+
 AMI-LA monitoring of T Tau analysis
 
 This repository contains full code to reproduce the analysis in:
